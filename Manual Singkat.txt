@@ -3,6 +3,8 @@ Petunjuk Penggunaan
 Email ID : test@mail.com
 Pass	 : Testtest
 
+link demo : http://pim.subjersey.my.id/
+
 ada 4 modul didalamnya
 
 1. customer 
